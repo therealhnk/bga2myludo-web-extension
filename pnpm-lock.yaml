@@ -65,8 +65,8 @@ importers:
         specifier: 19.3.0
         version: 19.3.0(@types/react@19.3.3)
       '@wxt-dev/auto-icons':
-        specifier: ^1.0.2
-        version: 1.1.2(@types/node@26.6.11)(wxt@0.21.5(rolldown@1.3.4)(typescript@7.0.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(less@4.4.0)(sass@1.108.2)))
+        specifier: ^2.0.0
+        version: 2.0.0(@types/node@26.6.11)(wxt@0.21.5(rolldown@1.3.4)(typescript@7.0.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(less@4.4.0)(sass@1.108.2)))
       '@wxt-dev/module-react':
         specifier: ^1.1.3
         version: 1.2.2(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(less@4.4.0)(sass@1.108.2))(wxt@0.21.5(rolldown@1.3.4)(typescript@7.0.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(less@4.4.0)(sass@1.108.2)))
@@ -1021,8 +1021,8 @@ packages:
   '@webext-core/match-patterns@2.0.0':
     resolution: {integrity: sha512-EsyMMKfQuSE4rWCjP/TifwvUWlhC/OhiGn5OK3p9F0d57UmtLib0nzguzPKyxM1/kZV7SkE+jYXkE8gsdPRLmw==}
 
-  '@wxt-dev/auto-icons@1.1.2':
-    resolution: {integrity: sha512-tLBTgvAAPj5n9VTrNVgbkqSvcuKTZjppgrpGq6YnZ+oOj69bqOWQdFRMhHutTcs4tvIvhgJ80LmhwQXhUyyTxA==}
+  '@wxt-dev/auto-icons@2.0.0':
+    resolution: {integrity: sha512-U6W62V37RKlGWb2vdOouaD7Xv2cIuCsPzdRrgOWD9yp4obt23oIz/LG+evrFecP19GtWtOT7Q6HpN9eSQKzS2A==}
     peerDependencies:
       wxt: '>=0.19.0'
 
@@ -1696,8 +1696,8 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
-  semver@7.8.5:
-    resolution: {integrity: sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==}
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -2704,7 +2704,7 @@ snapshots:
 
   '@webext-core/match-patterns@2.0.0': {}
 
-  '@wxt-dev/auto-icons@1.1.2(@types/node@26.6.11)(wxt@0.21.5(rolldown@1.3.4)(typescript@7.0.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(less@4.4.0)(sass@1.108.2)))':
+  '@wxt-dev/auto-icons@2.0.0(@types/node@26.6.11)(wxt@0.21.5(rolldown@1.3.4)(typescript@7.0.2)(vite@8.4.0(@types/node@26.6.11)(jiti@2.7.0)(less@4.4.0)(sass@1.108.2)))':
     dependencies:
       defu: 6.1.7
       sharp: 0.35.5(@types/node@26.6.11)
@@ -3334,13 +3334,13 @@ snapshots:
 
   semver@7.7.2: {}
 
-  semver@7.8.5: {}
+  semver@7.8.6: {}
 
   sharp@0.35.5(@types/node@26.6.11):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
-      semver: 7.8.5
+      semver: 7.8.6
     optionalDependencies:
       '@img/sharp-darwin-arm64': 0.35.5
       '@img/sharp-darwin-x64': 0.35.5
