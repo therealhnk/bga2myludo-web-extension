@@ -14,7 +14,7 @@ This PR updates the `games.json` file with the latest games from BoardGameArena.
 
 ### ✅ Résolus automatiquement (1)
 
-- [`finalchance`](https://en.boardgamearena.com/gamepanel?game=finalchance) Final Chance → [Final Chance (2026)](https://www.myludo.fr/#!/game/final-chance-100621) `final-chance-100621` ⚠️ _pas d’édition FR (gb), vérifier s’il en existe une au titre différent_
+- [`hundo`](https://en.boardgamearena.com/gamepanel?game=hundo) Hundo → [Hundo (2026)](https://www.myludo.fr/#!/game/hundo-102592) `hundo-102592` ⚠️ _pas d’édition FR (gb), vérifier s’il en existe une au titre différent_
 
 ### ⚠️ À traiter manuellement (1)
 
