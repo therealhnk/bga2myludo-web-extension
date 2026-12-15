@@ -14,7 +14,7 @@ This PR updates the `games.json` file with the latest games from BoardGameArena.
 
 ### ✅ Résolus automatiquement (1)
 
-- [`redlanterns`](https://en.boardgamearena.com/gamepanel?game=redlanterns) Red Lanterns → [Red Lanterns (2026)](https://www.myludo.fr/#!/game/red-lanterns-99997) `red-lanterns-99997`
+- [`potio`](https://en.boardgamearena.com/gamepanel?game=potio) Potio → [Potio (2026)](https://www.myludo.fr/#!/game/potio-101017) `potio-101017`
 
 ### Source URLs
 - [Beta games](https://fr.boardgamearena.com/gamelist?isBetaStatus=) - Games currently in beta testing
