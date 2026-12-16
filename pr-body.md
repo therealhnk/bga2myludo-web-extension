@@ -14,7 +14,7 @@ This PR updates the `games.json` file with the latest games from BoardGameArena.
 
 ### ✅ Résolus automatiquement (1)
 
-- [`potio`](https://en.boardgamearena.com/gamepanel?game=potio) Potio → [Potio (2026)](https://www.myludo.fr/#!/game/potio-101017) `potio-101017`
+- [`haati`](https://en.boardgamearena.com/gamepanel?game=haati) Haati → [Haati (2026)](https://www.myludo.fr/#!/game/haati-96916) `haati-96916`
 
 ### Source URLs
 - [Beta games](https://fr.boardgamearena.com/gamelist?isBetaStatus=) - Games currently in beta testing
