@@ -190,6 +190,7 @@
   "campeones": "83793",
   "canasta": "12542",
   "cannonades": "62268",
+  "cannonballcolony": "cannonball-colony-104109",
   "canosa": "68885",
   "cantstop": "24721",
   "cantstopexpress": "24560",
@@ -469,6 +470,7 @@
   "factum": "68953",
   "fadenfroh": "fadenfroh-101920",
   "faifo": "52295",
+  "fairy": "fairy-81162",
   "fairytrails": "39320",
   "falconry": "92141",
   "falloflumen": "fall-of-lumen-71198",
@@ -528,6 +530,7 @@
   "formulad": "8858",
   "fornorthwood": "67732",
   "forsale": "1081",
+  "fortheemperor": "for-the-emperor-88766",
   "fortheking": "49694",
   "fortify": "80635",
   "fortytwo": "69873",
@@ -813,6 +816,7 @@
   "livingforest": "50768",
   "livingforestduel": "79873",
   "livingstone": "8349",
+  "llamallama": "llama-llama-89179",
   "locomomo": "53460",
   "lodge": "lodge-94506",
   "logger": "66534",
@@ -1644,6 +1648,6 @@
   "zooloretto": "10968",
   "zoolorettodice": "zooloretto-2471",
   "zuuli": "69785",
-  "cannonballcolony": "",
-  "musterraisethebanners": ""
+  "beefriendly": "",
+  "musterraisethebanners": "muster-104110"
 }
